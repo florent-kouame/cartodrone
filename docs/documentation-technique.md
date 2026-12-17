@@ -6,15 +6,18 @@
 
 *En 2 ou 3 phrases : à quoi sert le site, pour qui.*
 
+Le site web statique sert à la présentation synoptique et interactive de la cartographie d’un terrain et des propriétés du sol. il s'agira donc de créer une page de présentation pour un cours de pédologie. Il servira d'outil pédagogique pour les futurs élèves qui pourront apprendre comment réaliser une cartographie par drone, une fosse pédologique et exploiter les informations qu’elle peut fournir.
+
 ## Liens
 
-- Site en ligne (GitHub Pages) :
-- Dépôt GitHub :
+- Site en ligne (GitHub Pages) : https://florent-kouame.github.io/cartodrone/
+- Dépôt GitHub : https://github.com/florent-kouame/cartodrone.git
 - Maquette (Figma) :
 
 ## Arborescence
 
 *L'arbre des fichiers, avec une ligne d'explication par fichier.*
+
 
 ## Pages et fonctionnalités
 

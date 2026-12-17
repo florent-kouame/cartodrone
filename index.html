@@ -11,9 +11,16 @@
 </head>
 <body>
   <header>
-    <a href="index.html">CartoDrone</a>
+
+    <div class=logo>
+      <img src="../cartodrone/images/logo.png" 
+      alt="logo"
+      width="120">
+    </div>
+
+    <div class="mainNav">
     <nav aria-label="Menu principal">
-      <ul>
+      <ul >
         <li><a href="index.html" aria-current="page">Accueil</a></li>
         <li><a href="pages/cartographie.html">Cartographie</a></li>
         <li><a href="pages/fosse.html">Fosse pédologique</a></li>
@@ -23,11 +30,61 @@
         <li><a href="pages/contact.html">Contact</a></li>
       </ul>
     </nav>
+    </div>
+
   </header>
 
-  <main>
-    <h1>CartoDrone</h1>
+  <main >
+    <section class="contenu1">
+    <div class="div1">
+      <h1>Lire une <br>
+        parcelle, du <br>
+        ciel jusqu'au <br>
+        sol
+      </h1>
+      <p>Cartographie par drone, fosse pédologique et <br> analyses : tout ce qu'il faut pour choisir les <br> bonnes cultures.</p>
+    </div>
 
+    <div class="div2">
+      <img src="images/photoSection1.png" 
+      alt="logo">
+    </div>
+    </section>
+     <br>
+    <section class="contenu2">
+      <div class="cont2">
+      <h3>Le projet</h3>
+      <p>Créer un site web interactif pour un cours de pédologie, avec des capsules vidéo que vous réalisez, qui explique comment faire une cartographie par drone, une fosse pédologique et en tirer des informations, et qui propose un outil recommandant des cultures aux agriculteurs à partir des analyses.</p>
+      </div> <br>
+      <div class="cont2">
+      <h3>Son intérêt</h3>
+      <p>Il rend visible un sol que l'on ne voit pas pour les futurs élèves, relie sur une seule chaîne le terrain (drone, fosse, analyses) à une décision agricole concrète, et vous fait pratiquer à la fois la programmation, la vidéo et l'agronomie.</p>
+      </div>
+      <div class="bnt">
+      <p class="bntExpl">Explorer les étapes</p>
+    </div>
+    </section>
+    <section class="etap">
+       <div class="grilEtap">
+                <article class="etapes">
+                    <img src="images/images.jpg" alt="etape1">
+                    <a href="cartographie.html">Cartographie</a>
+                    <p>Obtenez des cartes précises de vos parcelles grâce au drone</p>
+                </article>
+
+                <article class="etapes">
+                    <img src="images/fosse.jpeg" alt="étape2">
+                    <a href="etape2.html">Fosse pédologique </a>
+                    <p>Découvrez les caractéristiques de vos sols sur le terrain</p>
+                </article>
+
+                <article class="etapes">
+                    <img src="images/soil_analysis3.jpg" alt="étape3">
+                    <a href="etape3.html">Analyses du sol</a>
+                    <p>Analysez la fertilité et la santé de votre sol</p>
+                </article>
+            </div>
+    </section>
     <!-- TODO :
       Présentez le projet et son intérêt : à quoi sert ce site, pour qui
       (futurs élèves du cours de pédologie, agriculteurs), ce qu'on y apprend.
@@ -36,8 +93,8 @@
     -->
   </main>
 
-  <footer>
-    <p>CartoDrone · Brief 3 · Décembre 2026 · <!-- TODO : votre prénom et votre nom --></p>
+  <footer class="pied">
+    <p >CartoDrone · Brief 3 · Décembre 2026 · <!-- TODO : votre prénom et votre nom --></p>
   </footer>
 </body>
 </html>

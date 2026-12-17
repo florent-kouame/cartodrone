@@ -17,7 +17,7 @@
 ## Description des horizons
 
 | Horizon | Profondeur (cm) | Couleur | Texture | Structure | Racines | Observations |
-|---|---|---|---|---|---|---|
+|h1|0-3cm|dark reddish gray||---|---|---|
 | | | | | | | |
 
 ## Prélèvement des échantillons
